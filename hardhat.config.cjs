@@ -2,12 +2,12 @@ require("@nomiclabs/hardhat-web3");
 require("@nomiclabs/hardhat-truffle5");
 
 /** @type {import("hardhat/config").HardhatUserConfig} */
-const config = {
+module.exports = {
   solidity: {
-    version: "0.7.0",
-    settings: {
-      optimizer: { enabled: true, runs: 200 }
-    }
+    compilers: [
+      { version: "0.7.0" },
+      { version: "0.8.20" }
+    ]
   },
   networks: {
     hardhat: {
@@ -25,9 +25,5 @@ const config = {
     tests: "test",
     cache: "cache",
     artifacts: "artifacts"
-  },
+  }
 };
-
-module.exports = config;
-
-
