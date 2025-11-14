@@ -16,7 +16,6 @@ Clone the repo locally and install the NPM dependencies using pnpm:
 
 ### 2. Task
 
-**You only need to write code in the `Token.sol` file. Please ensure all the unit tests pass to successfully complete this part.**
 
 The contracts consist of a mintable ERC-20 `Token` (which is similar to a _Wrapped ETH_ token). Callers mint tokens by depositing ETH. They can then burn their token balance to get the equivalent amount of deposited ETH back.
 
@@ -29,5 +28,6 @@ You will thus need to **efficiently** keep track of individual token holder addr
 For a clearer understanding of how the code is supposed to work please refer to the tests in the `test` folder.
 
 Your Solution must pass the test: `pnpm run test` - run the tests (Hardhat)
+
 
 
