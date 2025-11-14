@@ -1,6 +1,4 @@
-# Tech interview smart contracts coding problem
 
-This is a Solidity coding problem for tech interviews. It is designed to take **no more than a few hours**.
 
 ## Getting setup
 
@@ -32,14 +30,4 @@ For a clearer understanding of how the code is supposed to work please refer to 
 
 Your Solution must pass the test: `pnpm run test` - run the tests (Hardhat)
 
-![Test Result](./test-result.png)
 
-### 3: Submission
-
-- Record a short [Loom video](https://www.loom.com) showing how it works, including the expected and actual behavior if you're testing.
-- Once you’ve completed the tasks, send the result to https://forms.gle/1E2z5713vGV9vhr4A.
-- Please make sure that your repository is **public** or share access if it's private.
-
-### 4. Deadline
-
-Please complete and submit the result within 1 ~ 2 hours since you accepted the invitation, unless otherwise discussed.
